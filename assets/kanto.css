@@ -24,9 +24,9 @@
 
 /* 対戦カード */
 .vs { display:grid; grid-template-columns:1fr auto 1fr; align-items:stretch; }
-.vs > div { position:relative; display:flex; flex-direction:column; justify-content:flex-end; min-width:0; min-height:clamp(330px,36vw,500px); padding:0 32px 30px; overflow:hidden; isolation:isolate; }
-.vs img { position:absolute; z-index:-2; top:0; left:50%; width:124%; max-width:none; height:auto; transform:translateX(-50%); } .vs > div::after { content:""; position:absolute; z-index:-1; inset:0; }
-.vs-a::after { background:linear-gradient(transparent 42%,rgba(44,42,114,.9) 74%,var(--purple)); } .vs-b::after { background:linear-gradient(transparent 42%,rgba(226,226,226,.9) 74%,#e2e2e2); }
+.vs > div { position:relative; display:flex; flex-direction:column; justify-content:flex-end; min-width:0; aspect-ratio:13/10; padding:0 32px 30px; overflow:hidden; isolation:isolate; }
+.vs img { position:absolute; z-index:-2; top:0; left:50%; width:272%; max-width:none; margin-top:-12%; height:auto; transform:translateX(-50%); } .vs > div::after { content:""; position:absolute; z-index:-1; inset:0; }
+.vs-a::after { background:linear-gradient(transparent 50%,rgba(30,28,84,.72) 78%,rgba(30,28,84,.88)); } .vs-b::after { background:radial-gradient(ellipse 42% 22% at 92% 64%,rgba(240,240,238,.94) 45%,transparent),linear-gradient(transparent 50%,rgba(240,240,238,.8) 78%,rgba(240,240,238,.92)); }
 .vs-a { background:var(--purple); color:#fff; } .vs-b { background:#e2e2e2; color:var(--black); text-align:right; }
 .vs span { display:block; font-family:var(--en); font-size:14px; font-weight:700; letter-spacing:.2em; }
 .vs b { display:block; margin-top:10px; font-family:var(--en); font-size:clamp(38px,7.6vw,112px); font-weight:700; line-height:.9; letter-spacing:-.045em; }
@@ -129,7 +129,7 @@ main.pg .vs { border:1px solid var(--black); }
   .hero-in { padding-bottom:84px; }
   .facts { grid-template-columns:1fr 1fr; margin-top:56px; } .facts div { padding:20px 12px 18px 0; } .facts div + div { padding-left:0; border-left:0; }
   .facts div:nth-child(n+3) { border-top:1px solid #cfcfcf; } .facts dd { font-size:15px; } .facts dd b { font-size:32px; }
-  .vs { grid-template-columns:1fr; } .vs > div { min-height:78vw; padding:0 20px 22px; } .vs b { font-size:17vw; } .uf { grid-template-columns:1fr; gap:24px; } .vs i { padding:12px 22px; font-size:18px; }
+  .vs { grid-template-columns:1fr; } .vs > div { padding:0 20px 22px; } .vs b { font-size:17vw; } .uf { grid-template-columns:1fr; gap:24px; } .vs i { padding:12px 22px; font-size:18px; }
   .count div { gap:22px; } .ms-note { padding-left:18px; font-size:15px; }
   .uni { grid-template-columns:1fr 1fr; } .uni a { min-height:0; padding:18px 16px; } .uni img { width:76px; height:76px; margin-bottom:16px; }
   .ti { grid-template-columns:1fr; gap:32px; margin-top:28px; } .ti > p { font-size:15.5px; line-height:2; } .tms { grid-template-columns:1fr; } .sd + .sd { margin-top:52px; } .tn { padding-bottom:64px; font-size:12.5px; } .tm tr > :first-child { width:58px; padding-left:16px; } .tm tr > :nth-child(4) { padding-right:16px; }
