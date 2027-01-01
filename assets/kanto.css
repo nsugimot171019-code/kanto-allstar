@@ -207,3 +207,13 @@ main.pg .vs { border:1px solid var(--black); }
 .gms tr > :nth-child(3) { width:130px; } .gms tr > :nth-child(n+4) { width:60px; } .gms i { display:inline-block; width:21px; margin-right:9px; border:1px solid var(--black); font-size:11px; font-style:normal; font-weight:700; line-height:19px; text-align:center; } .gms .win i { background:var(--black); color:#fff; } .gms td small { margin-left:5px; font-size:10px; font-weight:700; }
 @media (max-width:760px) { .op button::after { margin-left:3px; } .gms { font-size:12px; } .rec .gms th, .rec .gms td { padding:9px 4px; } .rec .gms tr > :first-child { width:36px; padding-left:8px; } .rec .gms tr > :last-child { padding-right:8px; } .rec .gms tbody th:not(.yr) { font-size:12px; white-space:normal; } .gms tr > :nth-child(3) { width:76px; } .gms tr > :nth-child(n+4) { width:22px; } .rec-gk .gms tr > :nth-child(n+4) { width:36px; } .gms i { width:17px; margin-right:4px; font-size:10px; line-height:15px; } .gms td small { margin-left:2px; font-size:9px; } .rec .gr > td { padding-bottom:16px; } }
 .pp .spec { width:100%; border-collapse:collapse; }
+
+/* TEAM PURPLE・WHITE のページの見出し: 背景にユニフォーム */
+.tmh { position:relative; margin-top:-71px; overflow:hidden; isolation:isolate; } .tmh > img { position:absolute; z-index:-2; top:0; left:72%; width:112%; max-width:none; height:auto; transform:translate(-50%,-13%); } .tmh::after { content:""; position:absolute; z-index:-1; inset:0; }
+.tmh .pg-list { margin:0; padding:96px 0 84px; } .pg > .tmh + .sec.gray { padding-top:96px; }
+.tmh-purple { background:var(--purple); color:#fff; } .tmh-purple::after { background:linear-gradient(90deg,rgba(30,28,84,.94) 22%,rgba(30,28,84,.72) 46%,rgba(30,28,84,0) 66%); }
+.tmh-white { background:#e6e6e4; } .tmh-white::after { background:linear-gradient(90deg,rgba(240,240,238,.96) 22%,rgba(240,240,238,.78) 46%,rgba(240,240,238,0) 66%); }
+@media (max-width:760px) {
+  .tmh { margin-top:-42px; } .tmh > img { left:50%; width:250%; transform:translate(-50%,-10%); } .tmh .pg-list { padding:250px 0 36px; } .tmh .pg-list .pg-en { margin-bottom:22px; } .tmh .pg-lead { margin-top:12px; } .pg > .tmh + .sec.gray { padding-top:60px; }
+  .tmh-purple::after { background:linear-gradient(transparent 34%,rgba(30,28,84,.8) 58%,rgba(30,28,84,.95)); } .tmh-white::after { background:linear-gradient(transparent 34%,rgba(240,240,238,.84) 58%,rgba(240,240,238,.97)); }
+}
