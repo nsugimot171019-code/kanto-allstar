@@ -40,9 +40,10 @@ main.pg .vs { border:1px solid var(--black); }
 /* 大学の一覧 */
 .uni { display:grid; grid-template-columns:repeat(5,1fr); border-top:1px solid var(--black); border-left:1px solid var(--black); }
 .uni a { display:flex; flex-direction:column; min-height:190px; padding:22px 20px 20px; background:#fff; border-right:1px solid var(--black); border-bottom:1px solid var(--black); text-decoration:none; transition:background .35s, color .35s; }
-.uni a:hover { background:var(--black); color:#fff; }
+.uni a:hover { background:#f0f0f0; }
+.uni img { width:96px; height:96px; object-fit:contain; margin-bottom:22px; }
 .uni b { font-family:var(--en); font-size:clamp(24px,2.5vw,34px); line-height:1; letter-spacing:-.04em; }
-.uni span { margin-top:auto; font-size:15px; font-weight:900; } .uni small { font-size:12px; font-weight:700; }
+.uni span { margin-top:16px; font-size:15px; font-weight:900; } .uni small { font-size:12px; font-weight:700; }
 
 /* 選手 */
 .tp { display:block; width:100%; max-height:620px; object-fit:cover; object-position:center 62%; }
@@ -78,6 +79,7 @@ main.pg .vs { border:1px solid var(--black); }
 .memo { max-width:860px; margin-top:48px; padding:30px 34px; background:var(--gray); font-size:14.5px; line-height:2; } .gray .memo { background:#fff; }
 .memo h3 { margin:0 0 8px; font-size:16px; font-weight:900; } .memo p + p { margin-top:8px; }
 .biz h3 { margin-top:16px; }
+.sty-pic { background-size:auto, cover; filter:none; }
 .sty-none { font-family:var(--en); font-size:40px; letter-spacing:-.04em; line-height:1; align-items:flex-end; }
 .foot-nav { display:flex; flex-wrap:wrap; gap:8px 24px; font-family:var(--en); font-size:12px; font-weight:700; } .foot-nav a { text-decoration:none; }
 .ft { padding-bottom:88px; } .ft-co { line-height:1.9; }
@@ -107,7 +109,7 @@ main.pg .vs { border:1px solid var(--black); }
   .facts div:nth-child(n+3) { border-top:1px solid #cfcfcf; } .facts dd { font-size:15px; } .facts dd b { font-size:32px; }
   .vs { grid-template-columns:1fr; } .vs > div { padding:36px 22px; } .vs b { font-size:17vw; } .vs i { padding:12px 22px; font-size:18px; }
   .count div { gap:22px; } .ms-note { padding-left:18px; font-size:15px; }
-  .uni { grid-template-columns:1fr 1fr; } .uni a { min-height:140px; padding:18px 16px; }
+  .uni { grid-template-columns:1fr 1fr; } .uni a { min-height:0; padding:18px 16px; } .uni img { width:76px; height:76px; margin-bottom:16px; }
   .ti { grid-template-columns:1fr; gap:32px; margin-top:28px; } .ti > p { font-size:15.5px; line-height:2; } .tms { grid-template-columns:1fr; } .sd + .sd { margin-top:52px; } .tn { padding-bottom:64px; font-size:12.5px; } .tm tr > :first-child { width:58px; padding-left:16px; } .tm tr > :nth-child(4) { padding-right:16px; }
   .mem { grid-template-columns:1fr 1fr; gap:30px 14px; } .mem-no { font-size:26px; }
   .med { grid-template-columns:1fr; gap:36px; } .more.btns { justify-content:flex-start; }

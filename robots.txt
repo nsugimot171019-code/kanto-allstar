@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kanto-allstar.hakunetsu-sports.jp/sitemap.xml
