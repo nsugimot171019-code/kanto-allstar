@@ -217,3 +217,10 @@ main.pg .vs { border:1px solid var(--black); }
   .tmh { margin-top:-42px; } .tmh > img { left:50%; width:250%; transform:translate(-50%,-10%); } .tmh .pg-list { padding:250px 0 36px; } .tmh .pg-list .pg-en { margin-bottom:22px; } .tmh .pg-lead { margin-top:12px; } .pg > .tmh + .sec.gray { padding-top:60px; }
   .tmh-purple::after { background:linear-gradient(transparent 34%,rgba(30,28,84,.8) 58%,rgba(30,28,84,.95)); } .tmh-white::after { background:linear-gradient(transparent 34%,rgba(240,240,238,.84) 58%,rgba(240,240,238,.97)); }
 }
+/* 試合結果・よくある質問 */
+.rs { border-top:1px solid #cfcfcf; } .rs + .sh { margin-top:96px; } .rs:has(+ .sh), .rs:has(+ .memo) { border-bottom:1px solid #cfcfcf; }
+.rs summary { display:flex; align-items:baseline; gap:16px; padding:22px 0; cursor:pointer; list-style:none; } .rs summary::-webkit-details-marker { display:none; } .rs summary h3 { margin:0; font-size:20px; } .rs summary span { font-size:13px; color:var(--mid); } .rs summary::after { content:"＋"; margin-left:auto; } .rs[open] summary::after { content:"−"; }
+.rs table { width:100%; margin-bottom:28px; border-collapse:collapse; background:#fff; font-size:15px; font-variant-numeric:tabular-nums; } .rs th, .rs td { padding:11px 14px; border-bottom:1px solid #e3e3e3; font-weight:400; text-align:left; } .rs thead th { font-size:12px; color:var(--mid); }
+.rs tr > :nth-child(1) { width:76px; white-space:nowrap; } .rs tr > :nth-child(2) { width:40%; text-align:right; } .rs tr > :nth-child(3) { width:110px; text-align:center; white-space:nowrap; } .rs td:nth-child(3) { font-weight:700; } .rs td small { margin-left:4px; font-size:10px; } .rs .w { font-weight:700; }
+.faq th { width:36%; }
+@media (max-width:760px) { .rs summary { padding:18px 0; } .rs summary h3 { font-size:17px; } .rs table { font-size:13px; } .rs th, .rs td { padding:10px 5px; } .rs tr > :nth-child(1) { width:44px; } .rs tr > :nth-child(3) { width:68px; } .rs td small { display:block; margin:0; } .rs + .sh { margin-top:64px; } .faq th { width:auto; } }
