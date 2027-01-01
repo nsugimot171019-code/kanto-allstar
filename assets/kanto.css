@@ -185,3 +185,18 @@ main.pg .vs { border:1px solid var(--black); }
 @media (max-width:760px) { .vs > a { padding:0 14px 16px; } .vs em { margin-top:8px; font-size:11px; } .pp { grid-template-columns:1fr; gap:32px; margin-bottom:64px; } .pp .spec th, .pp .spec td { display:table-cell; } .pp .spec th { width:120px; } .pp-n div + div { padding-left:10px; } .pp-n dt { font-size:11px; } .rec { font-size:14px; } .rec thead th { font-size:10px; } .rec .yr { width:58px; font-size:16px; } .rec .tt .yr, .rec tfoot th { padding-left:6px; } .rec .tt td:last-child, .rec tfoot td:last-child { padding-right:6px; } .tabs button { padding:9px 13px; font-size:13px; } }
 .rec th:first-child { width:110px; } .rec thead th:nth-child(2) { width:24%; } .rec tbody th:not(.yr), .rec thead th { white-space:nowrap; }
 @media (max-width:760px) { .rec th:first-child { width:50px; } .rec thead th { letter-spacing:-.04em; } .rec tbody th:not(.yr) { font-size:13px; letter-spacing:-.02em; } .rec .yr { width:50px; font-size:15px; } }
+
+/* 選手のページ: アンケートの答え */
+.pp-k { margin:-16px 0 32px; font-size:15px; font-weight:700; } .pp-k span { margin-left:18px; font-family:var(--en); letter-spacing:.02em; color:var(--mid); } .pp .spec td small { display:inline-block; width:4.4em; font-size:12px; color:var(--mid); }
+.pq { background:var(--black); color:#fff; } .pq p { font-size:14px; font-weight:700; } .pq blockquote { max-width:1000px; margin:28px 0 0; font-size:clamp(24px,3.5vw,46px); font-weight:900; line-height:1.65; letter-spacing:.01em; }
+.pq-v { background:#fff; color:var(--black); } .pq-v blockquote { font-size:clamp(19px,2.3vw,30px); line-height:1.9; }
+.pw { display:grid; grid-template-columns:1fr 1fr; gap:48px; } .pw div { padding-top:22px; border-top:2px solid var(--black); } .pw h3 { margin:0; font-size:14px; } .pw p { margin:18px 0 0; font-size:clamp(20px,2.4vw,32px); font-weight:900; line-height:1.6; }
+.qa { margin:0; border-top:2px solid var(--black); } .qa div { display:grid; grid-template-columns:300px 1fr; gap:32px; padding:26px 0; border-bottom:1px solid #c9c9c9; } .qa dt { font-size:14px; font-weight:700; line-height:2; } .qa dd { margin:0; font-size:17px; line-height:1.95; }
+@media (max-width:760px) { .pw { grid-template-columns:1fr; gap:36px; } .qa div { grid-template-columns:1fr; gap:8px; padding:20px 0; } .qa dd { font-size:16px; } .pp-k span { display:block; margin:6px 0 0; } }
+.pp { align-items:start; } .in:has(> .pg-head) + .sec.gray { padding-top:96px; } .in:has(> .pp) + .sec.pq { padding-top:110px; padding-bottom:110px; }
+@media (max-width:760px) { .in:has(> .pg-head) + .sec.gray { padding-top:60px; } .in:has(> .pp) + .sec.pq { padding-top:68px; padding-bottom:68px; } }
+/* 大学名とロゴ（選手カード・44名の表・選手のページ） */
+.mem-u { display:flex; align-items:center; gap:8px; margin:10px 0 8px; font-size:15px; font-weight:700; line-height:1.4; } .mem-u .lg { flex:none; width:32px; height:32px; }
+.tm td .tm-u small { font-size:14px; font-weight:700; color:var(--black); } .tm .lg { width:28px; height:28px; } .pp-u { font-size:18px; font-weight:700; } .pp-u .lg { width:38px; height:38px; }
+.pq blockquote, .pw p { word-break:auto-phrase; line-break:strict; text-wrap:pretty; }
+@media (max-width:760px) { .mem-u { gap:6px; font-size:13px; letter-spacing:-.02em; } .mem-u .lg { width:26px; height:26px; } .tm td .tm-u small { font-size:12px; } .tm .lg { width:22px; height:22px; } }
